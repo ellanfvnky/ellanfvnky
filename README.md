@@ -1,129 +1,95 @@
 <div align="center">
 
-# 👋 Hi, I'm Ellan Fvnky
+<!-- Header Banner -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6366f1,50:8b5cf6,100:ec4899&height=200&section=header&text=Ellan%20Fvnky&fontSize=58&fontColor=ffffff&fontAlignY=38&desc=Independent%20Full-Stack%20Developer%20%7C%20Solo%20Builder%20%F0%9F%87%AE%F0%9F%87%A9&descAlignY=60&descSize=17&animation=fadeIn" width="100%" />
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=28&pause=1000&color=7C3AED&center=true&vCenter=true&width=750&lines=Independent+Full-Stack+Developer;TypeScript+%7C+React+%7C+Python;Rentals%2C+E-Commerce+%26+Desktop+Tools;Open+Source+%26+Self-Directed+Projects;Always+Shipping+Something+New" alt="Typing SVG" />
-
-<p>
-Independent developer from Indonesia 🇮🇩 — building rental platforms, e-commerce storefronts, and cross-platform desktop tools.
-</p>
-
-<p>
-<a href="https://github.com/ellanfvnky">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-</a>
+<!-- Animated Typing Subtitle -->
 <a href="https://ellanfvnky.com">
-<img src="https://img.shields.io/badge/Portfolio-7C3AED?style=for-the-badge" alt="Portfolio"/>
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=680&lines=Building+VATRA-BOT+%E2%80%94+WhatsApp+Bot+%26+Gateway+Platform;Shipping+Full-Stack+Web%2C+Desktop+%26+Mobile+Apps;Solo+Builder+%E2%80%94+Design%2C+Code%2C+Ship+%26+Maintain+End-to-End" alt="Typing SVG" />
 </a>
-<a href="mailto:ellanfvnky@gmail.com">
-<img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-</a>
+
+<br/>
+
+<!-- Social Badges -->
+<p>
+  <a href="https://ellanfvnky.com"><img src="https://img.shields.io/badge/Portfolio-8B5CF6?style=for-the-badge&logo=vercel&logoColor=white" /></a>
+  <a href="https://bot.vatrachos.id"><img src="https://img.shields.io/badge/VATRA--BOT-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" /></a>
+  <a href="mailto:ellanfvnky@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="https://instagram.com/ellanfvnky"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
+  <a href="https://youtube.com/@ellanfvnky"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" /></a>
+  <a href="https://x.com/ellanfvnky"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" /></a>
 </p>
 
-<img src="https://komarev.com/ghpvc/?username=ellanfvnky&style=for-the-badge&color=7C3AED" alt="Profile views"/>
+<p>
+  <img src="https://komarev.com/ghpvc/?username=ellanfvnky&label=PROFILE%20VIEWS&color=8b5cf6&style=for-the-badge" alt="Profile Views" />
+  <img src="https://img.shields.io/github/followers/ellanfvnky?label=FOLLOWERS&color=6366f1&style=for-the-badge" alt="Followers" />
+</p>
 
 </div>
 
 ---
 
-# 💫 About Me
+### 👨‍💻 About Me
 
 ```ts
 const ellan = {
   role: "Independent Full-Stack Developer",
-  location: "Lampung, Indonesia 🇮🇩",
+  location: "Bandar Lampung, Indonesia 🇮🇩",
   projects: [
-    "Vatra Outdoor — outdoor gear rental platform",
-    "Ellan Fvnky Store — music sales storefront",
-    "MediaFlow — cross-platform media downloader/converter",
-    "Instagram Follow Checker — browser extension for follower insights"
+    "VATRA-BOT — Modular WhatsApp Bot & Multi-Session Gateway Platform",
+    "Vatra Outdoor — Outdoor gear rental platform",
+    "Ellan Fvnky Store — Music sales storefront",
+    "MediaFlow — Cross-platform media downloader & converter",
+    "Instagram Follow Checker — Browser extension for follower insights"
   ],
   stack: {
-    frontend: ["React", "TypeScript", "Tailwind CSS", "Vite", "HTML"],
-    backend: ["FastAPI (Python)"],
-    platforms: ["Electron (Desktop)", "Android (Capacitor)"]
+    frontend: ["React", "Vue", "Nuxt 3", "TypeScript", "Tailwind CSS", "Vite"],
+    backend: ["Node.js", "FastAPI (Python)", "Socket.IO", "MariaDB", "SQLite"],
+    platforms: ["WhatsApp Multi-Device", "Electron (Desktop)", "Android (Capacitor)"]
   },
-  approach: "Solo builder — design, code, ship, and maintain end to end"
-}
+  approach: "Solo builder — design, code, ship, and maintain end-to-end"
+};
 ```
 
 ---
 
-# 🎯 Current Focus
+### 🚀 Featured Projects
 
-- 🏕 Running **Vatra Outdoor**, a rental platform for tents and outdoor gear
-- 🎵 Building **Ellan Fvnky Store**, a storefront for selling music
-- 🎬 Evolving **MediaFlow** into a polished desktop + Android media toolkit
-- ⚡ Shipping independent projects end to end, from idea to deployment
+| Project | Description | Stack |
+| :--- | :--- | :--- |
+| 🤖 **[VATRA-BOT](https://bot.vatrachos.id)** | Modular WhatsApp Bot & Multi-Session Gateway Platform with Nuxt 3 dashboard, real-time WebSocket console, 400+ plugins & AI integration. | `Node.js` `Nuxt 3` `Baileys` `Socket.IO` `MariaDB` |
+| 🏕️ **Vatra Outdoor** | End-to-end outdoor gear & camping tent rental platform. | `React` `TypeScript` `Tailwind CSS` `FastAPI` |
+| 🎵 **Ellan Fvnky Store** | Digital music sales storefront built for independent releases. | `React` `TypeScript` `Vite` `Tailwind CSS` |
+| ⚡ **MediaFlow** | Cross-platform desktop & Android media downloader/converter toolkit. | `Electron` `Capacitor` `TypeScript` `FFmpeg` |
+| 🔍 **Instagram Follow Checker** | Lightweight browser extension for quick follower & unfollower insights. | `JavaScript` `Chrome Extension` |
 
 ---
 
-# 🛠 Tech Stack
+### 🛠️ Tech Stack
 
 <div align="center">
-<img src="https://skillicons.dev/icons?i=js,ts,html,python,react,vite,tailwind,electron,fastapi,androidstudio,git,github,linux&perline=6" alt="Tech stack"/>
+  <img src="https://skillicons.dev/icons?i=js,ts,py,html,css,react,vue,nuxt,tailwind,vite" alt="Frontend Stack" />
+  <br/>
+  <img src="https://skillicons.dev/icons?i=nodejs,fastapi,electron,sqlite,mysql,linux,git,github,vscode" alt="Backend & Tools Stack" />
 </div>
 
 ---
 
-# 📈 Contribution Graph
+### 📊 GitHub Analytics
 
 <div align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=ellanfvnky&theme=tokyo-night&hide_border=true" alt="Contribution graph"/>
+  <img height="175" src="https://github-readme-stats.vercel.app/api?username=ellanfvnky&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=a78bfa&icon_color=ec4899&count_private=true" alt="Ellan's GitHub Stats" />
+  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ellanfvnky&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=a78bfa&langs_count=8" alt="Top Languages" />
 </div>
 
----
-
-# 💼 Featured Projects
-
-| Project | Description |
-|---|---|
-| 🏕 **Vatra Outdoor** | Rental platform for tents and outdoor gear — TypeScript |
-| 🎵 **Ellan Fvnky Store** | Storefront for selling music — TypeScript |
-| 🎬 **[MediaFlow](https://github.com/ellanfvnky/MediaFlow)** | Cross-platform media downloader/converter — Electron + React desktop, React + Capacitor Android |
-| 📱 **[Instagram Follow Checker](https://github.com/ellanfvnky/instagram-follow-checker)** | Browser extension for Instagram follower insights |
-
----
-
-# 🌐 Connect With Me
+<br/>
 
 <div align="center">
-<a href="https://github.com/ellanfvnky">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-</a>
-<a href="https://ellanfvnky.com">
-<img src="https://img.shields.io/badge/Website-7C3AED?style=for-the-badge" alt="Website"/>
-</a>
-<a href="mailto:ellanfvnky@gmail.com">
-<img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-</a>
-<a href="https://instagram.com/ellanfvnky">
-<img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
-</a>
-<a href="https://youtube.com/@ellanfvnky">
-<img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"/>
-</a>
-<a href="https://x.com/ellanfvnky">
-<img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"/>
-</a>
+  <img src="https://streak-stats.demolab.com?user=ellanfvnky&theme=tokyonight&hide_border=true&background=0d1117&ring=8b5cf6&fire=ec4899&currStreakLabel=a78bfa" alt="GitHub Streak" />
 </div>
 
----
-
-# 🐍 Contribution Snake
+<br/>
 
 <div align="center">
-
-![Contribution snake](https://raw.githubusercontent.com/ellanfvnky/ellanfvnky/output/github-contribution-grid-snake-dark.svg)
-
-</div>
-
----
-
-<div align="center">
-
-### ⭐ Thanks for stopping by!
-
-**Turning ideas into shipped products — solo, end to end.**
-
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6366f1,50:8b5cf6,100:ec4899&height=100&section=footer" width="100%" />
 </div>
