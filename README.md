@@ -78,14 +78,26 @@ const ellan = {
 ### 📊 GitHub Analytics
 
 <div align="center">
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=ellanfvnky&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=a78bfa&icon_color=ec4899&count_private=true" alt="Ellan's GitHub Stats" />
-  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ellanfvnky&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=a78bfa&langs_count=8" alt="Top Languages" />
+  <img height="175" src="https://github-readme-stats-fast.vercel.app/api?username=ellanfvnky&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=a78bfa&icon_color=ec4899&count_private=true" alt="Ellan's GitHub Stats" />
+  <img height="175" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=ellanfvnky&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=a78bfa&langs_count=8" alt="Top Languages" />
 </div>
 
 <br/>
 
 <div align="center">
   <img src="https://streak-stats.demolab.com?user=ellanfvnky&theme=tokyonight&hide_border=true&background=0d1117&ring=8b5cf6&fire=ec4899&currStreakLabel=a78bfa" alt="GitHub Streak" />
+</div>
+
+---
+
+### 🐍 Contribution Snake
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ellanfvnky/ellanfvnky/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ellanfvnky/ellanfvnky/output/github-contribution-grid-snake.svg" />
+    <img alt="GitHub Contribution Grid Snake Animation" src="https://raw.githubusercontent.com/ellanfvnky/ellanfvnky/output/github-contribution-grid-snake-dark.svg" />
+  </picture>
 </div>
 
 <br/>
